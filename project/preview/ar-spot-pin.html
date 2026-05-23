@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>AR Spot Pin</title>
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  body { margin:0; background:#0A0F1E; font-family: var(--font-thai); width: 700px; color: white; overflow: hidden; }
+  .card {
+    padding: 24px; display: flex; gap: 36px; align-items: center;
+    background:
+      radial-gradient(circle at 30% 40%, rgba(38,166,154,0.10), transparent 50%),
+      radial-gradient(circle at 80% 70%, rgba(245,166,35,0.08), transparent 50%),
+      #0A0F1E;
+    position: relative;
+  }
+  .card::before {
+    content: '';
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(38,166,154,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(38,166,154,0.06) 1px, transparent 1px);
+    background-size: 32px 32px;
+    pointer-events: none;
+  }
+  .stage { position: relative; z-index: 1; display:flex; gap: 36px; align-items: center; }
+  .pin-wrap {
+    position: relative;
+    width: 100px; height: 100px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .pulse {
+    position: absolute; inset: 0;
+    border-radius: 999px;
+    background: radial-gradient(circle, rgba(245,166,35,0.55), transparent 70%);
+    animation: pulse 2s var(--ease-out-quart) infinite;
+  }
+  @keyframes pulse {
+    0% { transform: scale(0.6); opacity: 0.9; }
+    100% { transform: scale(1.6); opacity: 0; }
+  }
+  .pin {
+    width: 56px; height: 56px;
+    background: radial-gradient(circle at 30% 25%, #FFE3A0, #F5A623 65%, #C77E0A);
+    border-radius: 999px;
+    border: 2.5px solid #1A237E;
+    box-shadow: 0 8px 24px rgba(245,166,35,0.55);
+    display:flex; align-items:center; justify-content:center;
+    color: #1A237E;
+    z-index: 2;
+  }
+  .info {
+    background: rgba(17,23,51,0.72);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.10);
+    border-radius: 16px;
+    padding: 14px 18px;
+    flex: 1;
+  }
+  .info .ttl { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #FFD27A; }
+  .info .name { font-size: 18px; font-weight: 700; margin-top: 4px; }
+  .info .meta { font-size: 12px; color: rgba(255,255,255,0.65); margin-top: 4px; font-family: var(--font-mono); }
+</style>
+</head>
+<body>
+<div class="card"><div class="stage">
+  <div class="pin-wrap">
+    <div class="pulse"></div>
+    <div class="pin">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 7-8 13-8 13s-8-6-8-13a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+    </div>
+  </div>
+  <div class="info">
+    <div class="ttl">AR SPOT · LIVE</div>
+    <div class="name">วัดราชบพิธสถิตมหาสีมาราม</div>
+    <div class="meta">+200 pts · 800 m · 12 stories</div>
+  </div>
+</div></div>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Type — Body / Caption</title>
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  body { margin:0; background:#fff; font-family: var(--font-thai); width: 700px; }
+  .card { padding: 22px 24px; display: flex; flex-direction: column; gap: 8px; }
+  .label { font-size: 12px; color: var(--ink-500); font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; }
+  .row { display: flex; align-items: baseline; gap: 16px; padding: 8px 0; border-bottom: 1px dashed var(--ink-100); }
+  .row:last-child { border: 0; }
+  .spec { font-family: var(--font-mono); font-size: 10px; color: var(--ink-500); width: 92px; flex: none; }
+  .sample { flex: 1; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="label">Body — Prompt 400 (youth surface scale)</div>
+  <div class="row"><div class="spec">body-lg · 17</div><div class="sample t-body-lg">บันทึกเรื่องราวของคุณยายสมศรี ถูกฟังโดยคนรุ่นใหม่ในย่านนี้แล้ว 47 ครั้งในวันนี้</div></div>
+  <div class="row"><div class="spec">body · 15</div><div class="sample t-body">ช่วยพาคุณยายไปโรงพยาบาลในเช้าวันพรุ่งนี้ ระยะทาง 2.4 กม.</div></div>
+  <div class="row"><div class="spec">body-sm · 13</div><div class="sample t-body-sm">+200 แต้มปัญญา · ห่าง 800 ม. · ต้องการภายใน 3 ชม.</div></div>
+  <div class="row"><div class="spec">caption · 12</div><div class="sample t-caption" style="text-transform:uppercase; color:var(--ink-500);">AR SPOT · วัดราชบพิธ</div></div>
+  <div class="row"><div class="spec">mono · 13</div><div class="sample t-mono">+200 pts · 13.7563°N, 100.5018°E</div></div>
+</div>
+</body>
+</html>

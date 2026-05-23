@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Buttons — Elder</title>
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  body { margin:0; background:#FFF8F0; font-family: var(--font-thai); width: 700px; }
+  .card { padding: 24px 26px; display: flex; flex-direction: column; gap: 16px; }
+  .label { font-size: 11px; color: var(--ink-500); font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; }
+  .row { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+  button { font-family: var(--font-thai); border: 0; cursor: pointer; }
+  .e-primary {
+    background: linear-gradient(135deg, #F5A623, #C77E0A);
+    color: white;
+    font-weight: 700;
+    font-size: 22px;
+    padding: 18px 36px;
+    border-radius: 999px;
+    min-height: 64px;
+    box-shadow: 0 10px 28px rgba(245,166,35,0.30);
+  }
+  .e-secondary {
+    background: white;
+    color: #14151B;
+    font-weight: 600;
+    font-size: 20px;
+    padding: 16px 28px;
+    border-radius: 999px;
+    min-height: 60px;
+    border: 2px solid #F5A623;
+  }
+  .e-quiet {
+    background: transparent;
+    color: var(--ink-700);
+    font-weight: 500;
+    font-size: 18px;
+    padding: 14px 20px;
+    border-radius: 999px;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="label">Elder surface — large hit targets, gold primary</div>
+  <div class="row">
+    <button class="e-primary">แลก</button>
+    <button class="e-secondary">บันทึกเรื่องราว</button>
+    <button class="e-quiet">ดูทั้งหมด</button>
+  </div>
+</div>
+</body>
+</html>

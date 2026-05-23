@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Buttons — Youth</title>
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  body {
+    margin:0;
+    background:
+      radial-gradient(circle at 18% 30%, rgba(245,166,35,0.10), transparent 55%),
+      radial-gradient(circle at 82% 70%, rgba(38,166,154,0.12), transparent 55%),
+      #20305E;
+    font-family: var(--font-thai);
+    width: 700px;
+    color: #F2F4FA;
+    position: relative;
+  }
+  body::before {
+    content: ''; position: absolute; inset: 0;
+    background:
+      linear-gradient(rgba(38,166,154,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(38,166,154,0.05) 1px, transparent 1px);
+    background-size: 32px 32px;
+    pointer-events: none;
+  }
+  .card { padding: 24px 24px; display: flex; flex-direction: column; gap: 14px; position: relative; }
+  .row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  .label { font-size: 11px; color: rgba(255,255,255,0.55); font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; }
+  button { font-family: var(--font-thai); border: 0; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; }
+  .btn-primary {
+    background: linear-gradient(135deg, #26A69A, #00796B);
+    color: white;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 14px 22px;
+    border-radius: 999px;
+    box-shadow: 0 6px 18px rgba(38,166,154,0.40);
+  }
+  .btn-gold {
+    background: linear-gradient(135deg, #FFD27A, #F5A623);
+    color: #7A4D00;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 14px 22px;
+    border-radius: 999px;
+    box-shadow: 0 6px 18px rgba(245,166,35,0.40);
+  }
+  .btn-ghost {
+    background: rgba(255,255,255,0.10);
+    color: white;
+    font-weight: 500;
+    font-size: 14px;
+    padding: 12px 20px;
+    border-radius: 999px;
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.10);
+  }
+  .btn-icon {
+    background: rgba(255,255,255,0.10);
+    color: white;
+    width: 44px; height: 44px;
+    border-radius: 999px;
+    display: inline-flex; align-items:center; justify-content:center;
+    border: 1px solid rgba(255,255,255,0.10);
+  }
+  .chip {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: rgba(245,166,35,0.20);
+    color: #FFD27A;
+    font-weight: 600;
+    font-size: 12px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(245,166,35,0.18);
+  }
+  .ico { width: 16px; height: 16px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="label">Youth surface — buttons on lifted navy</div>
+  <div class="row">
+    <button class="btn-primary">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2M7 12h10"/></svg>
+      เริ่มผจญภัย
+    </button>
+    <button class="btn-gold">
+      <svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 14.5 8.5 21 11 14.5 13.5 12 20 9.5 13.5 3 11 9.5 8.5Z"/></svg>
+      +200 แต้ม
+    </button>
+    <button class="btn-ghost">ดูทั้งหมด</button>
+    <button class="btn-icon">
+      <svg class="ico" style="width:20px;height:20px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 7-8 13-8 13s-8-6-8-13a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+    </button>
+    <span class="chip">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 7-8 13-8 13s-8-6-8-13a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+      AR SPOT · 800 ม.
+    </span>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Tab Bars</title>
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  body { margin:0; background:#E6E8F0; font-family: var(--font-thai); width: 700px; }
+  .card { padding: 22px; display: flex; flex-direction: column; gap: 16px; }
+  .lbl { font-size: 11px; color: var(--ink-500); font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; }
+  .stage-y { background: #20305E; border-radius: 24px; padding: 18px;
+    background-image:
+      linear-gradient(rgba(38,166,154,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(38,166,154,0.06) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+  .stage-e { background: #FFF8F0; border-radius: 24px; padding: 18px; }
+
+  /* youth */
+  .tabs-y {
+    background:
+      linear-gradient(135deg, rgba(43,62,120,0.92), rgba(32,48,94,0.92));
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 28px;
+    padding: 10px 14px;
+    display: flex; gap: 8px;
+    box-shadow: 0 12px 36px rgba(20,30,80,0.40);
+  }
+  .ty-item {
+    flex: 1;
+    display: flex; flex-direction: column; align-items: center; gap: 4px;
+    padding: 10px 0;
+    color: rgba(255,255,255,0.55);
+    border-radius: 18px;
+    font-size: 11px; font-weight: 500;
+  }
+  .ty-active {
+    background: rgba(38,166,154,0.18);
+    color: #80CBC4;
+    box-shadow: inset 0 0 0 1px rgba(38,166,154,0.30);
+  }
+  .ty-item svg { width: 22px; height: 22px; }
+
+  /* elder */
+  .tabs-e {
+    background: #FFFDF7;
+    border-radius: 28px;
+    padding: 14px 16px;
+    display: flex; gap: 8px;
+    box-shadow: 0 -4px 20px rgba(20,24,50,0.08);
+  }
+  .te-item {
+    flex: 1;
+    display: flex; flex-direction: column; align-items: center; gap: 6px;
+    padding: 10px 0;
+    color: var(--ink-500);
+    border-radius: 20px;
+    font-size: 15px; font-weight: 600;
+  }
+  .te-active {
+    background: linear-gradient(135deg,#FFF1D6,#FFD27A);
+    color: #7A4D00;
+  }
+  .te-item svg { width: 30px; height: 30px; stroke-width: 2.5; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="lbl">Youth tab bar — สำรวจ · AR Scan · งานอาสา</div>
+  <div class="stage-y"><div class="tabs-y">
+    <div class="ty-item ty-active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6v15l6-3 6 3 6-3V3l-6 3-6-3-6 3Z"/></svg>สำรวจ</div>
+    <div class="ty-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2M7 12h10"/></svg>AR Scan</div>
+    <div class="ty-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 14h2a2 2 0 0 1 0 4h-3l-3 2v-4H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6"/><path d="M15.4 17.5a2.5 2.5 0 1 1 3.6-3.5 2.5 2.5 0 1 1 3.6 3.5L19 21Z"/></svg>งานอาสา</div>
+  </div></div>
+
+  <div class="lbl">Elder tab bar — แลกแต้ม · หน้าหลัก · ธนาคารปัญญา</div>
+  <div class="stage-e"><div class="tabs-e">
+    <div class="te-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8V21M3 12h18M8 8V5a3 3 0 0 1 4-1.5M16 8V5a3 3 0 0 0-4-1.5"/></svg>แลกแต้ม</div>
+    <div class="te-item te-active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 3l9 8M5 9.5V21h14V9.5"/></svg>หน้าหลัก</div>
+    <div class="te-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10V6l9-3 9 3v4M3 10h18M3 10v8a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-8M8 14v2M12 14v2M16 14v2"/></svg>ธนาคารปัญญา</div>
+  </div></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Semantic Colors</title>
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  body { margin:0; background:#fff; font-family: var(--font-thai); width: 700px; }
+  .card { padding: 22px 24px; display: flex; flex-direction: column; gap: 12px; }
+  .label { font-size: 12px; color: var(--ink-500); font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; }
+  .rows { display: flex; flex-direction: column; gap: 8px; }
+  .pill {
+    display: flex; align-items: center; gap: 12px;
+    padding: 12px 16px; border-radius: 14px;
+    font-family: var(--font-thai); font-size: 14px;
+  }
+  .dot { width: 18px; height: 18px; border-radius: 999px; flex: none; }
+  .name { font-weight: 600; }
+  .hex { font-family: var(--font-mono); font-size: 11px; opacity: 0.7; margin-left: auto; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="label">Semantic states</div>
+  <div class="rows">
+    <div class="pill" style="background:#E5F5EC; color:#1F5B3B">
+      <span class="dot" style="background:#4CAF82"></span>
+      <span class="name">success</span>
+      <span>เก็บเรื่องราวสำเร็จ</span>
+      <span class="hex">#4CAF82</span>
+    </div>
+    <div class="pill" style="background:#FFF1D6; color:#7A4D00">
+      <span class="dot" style="background:#E08A00"></span>
+      <span class="name">warning</span>
+      <span>เหลือ 2 ชั่วโมง</span>
+      <span class="hex">#E08A00</span>
+    </div>
+    <div class="pill" style="background:#FCE6E6; color:#7C1F1F">
+      <span class="dot" style="background:#D64545"></span>
+      <span class="name">danger</span>
+      <span>เชื่อมต่อไม่สำเร็จ</span>
+      <span class="hex">#D64545</span>
+    </div>
+    <div class="pill" style="background:#E1F5FE; color:#01416E">
+      <span class="dot" style="background:#0288D1"></span>
+      <span class="name">info</span>
+      <span>มีกิจกรรมใหม่ในย่านนี้</span>
+      <span class="hex">#0288D1</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>

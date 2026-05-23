@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8" />
+<title>วัยวัฒน์ — Volunteer App</title>
+<link rel="stylesheet" href="../../colors_and_type.css" />
+<style>
+  html, body { margin: 0; padding: 0; background: #f6f4ef; }
+  body {
+    min-height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    padding: 40px 20px;
+    box-sizing: border-box;
+    font-family: 'Prompt', sans-serif;
+  }
+  @keyframes ar-pulse {
+    0% { transform: scale(0.6); opacity: 0.9; }
+    100% { transform: scale(1.6); opacity: 0; }
+  }
+  @keyframes fadein {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes route-march {
+    0%   { stroke-dashoffset: 0; }
+    100% { stroke-dashoffset: -14; }
+  }
+  @keyframes sheet-up {
+    0%   { transform: translateY(40px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+  }
+  #app { display: flex; }
+</style>
+</head>
+<body>
+<div id="app"></div>
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+<script type="text/babel" src="../ios-frame.jsx"></script>
+<script type="text/babel" src="../Icons.jsx"></script>
+<script type="text/babel" src="../WaiwatLogo.jsx"></script>
+<script type="text/babel" src="./YouthShared.jsx"></script>
+<script type="text/babel" src="./MapBackground.jsx"></script>
+<script type="text/babel" src="./MapView.jsx"></script>
+<script type="text/babel" src="./ARScanView.jsx"></script>
+<script type="text/babel" src="./JobsView.jsx"></script>
+<script type="text/babel" src="./UploadView.jsx"></script>
+<script type="text/babel" src="./YouthTabBar.jsx"></script>
+<script type="text/babel" src="./YouthApp.jsx"></script>
+</body>
+</html>

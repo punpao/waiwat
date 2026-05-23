@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Elder Surface — Cream Paper</title>
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  body { margin:0; background:#fff; font-family: var(--font-thai); width: 700px; }
+  .card { padding: 22px 24px; display: flex; flex-direction: column; gap: 12px; }
+  .label { font-size: 12px; color: var(--ink-500); font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; }
+  .row { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 10px; }
+  .sw { display: flex; flex-direction: column; gap: 6px; }
+  .chip { height: 72px; border-radius: 14px; border: 1px solid var(--ink-100); }
+  .name { font-size: 11px; font-weight: 600; color: var(--ink-900); }
+  .hex { font-size: 10px; color: var(--ink-500); font-family: var(--font-mono); }
+  .live {
+    background: #FFF8F0;
+    border-radius: 18px;
+    padding: 18px 20px;
+    display: flex;
+    gap: 14px;
+    align-items: center;
+  }
+  .live-card {
+    background: linear-gradient(135deg, #FFF1D6, #FFD27A 60%, #F5A623);
+    border-radius: 18px;
+    padding: 14px 18px;
+    box-shadow: 0 10px 28px rgba(245,166,35,0.30);
+    flex: 1;
+  }
+  .live-card .e-label { font-size: 13px; color: #7A4D00; font-weight: 600; }
+  .live-card .e-num { font-size: 32px; font-weight: 700; color: #14151B; letter-spacing: -0.02em; }
+  .live-card .e-num small { font-size: 14px; font-weight: 500; color: #2A2D3A; margin-left: 6px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="label">Elder surface — warm cream + gold gradient hero</div>
+  <div class="row">
+    <div class="sw"><div class="chip" style="background:#FFF8F0"></div><div class="name">cream</div><div class="hex">#FFF8F0</div></div>
+    <div class="sw"><div class="chip" style="background:#FAF1E1"></div><div class="name">cream-soft</div><div class="hex">#FAF1E1</div></div>
+    <div class="sw"><div class="chip" style="background:#FFFDF7"></div><div class="name">paper</div><div class="hex">#FFFDF7</div></div>
+    <div class="sw"><div class="chip" style="background:linear-gradient(135deg,#FFF1D6,#FFD27A 60%,#F5A623)"></div><div class="name">hero-gold</div><div class="hex">gradient</div></div>
+  </div>
+  <div class="live">
+    <div class="live-card">
+      <div class="e-label">แต้มปัญญาของคุณ</div>
+      <div class="e-num">1,240<small>แต้ม</small></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Neutrals</title>
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  body { margin:0; background:#fff; font-family: var(--font-thai); width: 700px; }
+  .card { padding: 22px 24px; display: flex; flex-direction: column; gap: 12px; }
+  .label { font-size: 12px; color: var(--ink-500); font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; }
+  .scale { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+  .sw { display: flex; flex-direction: column; gap: 4px; }
+  .chip { height: 56px; border-radius: 10px; border: 1px solid rgba(20,24,50,0.04); }
+  .name { font-size: 10px; font-weight: 600; color: var(--ink-900); }
+  .hex { font-size: 9px; color: var(--ink-500); font-family: var(--font-mono); }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="label">Neutrals — ink scale</div>
+  <div class="scale">
+    <div class="sw"><div class="chip" style="background:#F4F5F9"></div><div class="name">ink-050</div><div class="hex">#F4F5F9</div></div>
+    <div class="sw"><div class="chip" style="background:#E6E8F0"></div><div class="name">ink-100</div><div class="hex">#E6E8F0</div></div>
+    <div class="sw"><div class="chip" style="background:#C7CAD6"></div><div class="name">ink-200</div><div class="hex">#C7CAD6</div></div>
+    <div class="sw"><div class="chip" style="background:#9095A8"></div><div class="name">ink-300</div><div class="hex">#9095A8</div></div>
+    <div class="sw"><div class="chip" style="background:#565A6E"></div><div class="name">ink-500</div><div class="hex">#565A6E</div></div>
+    <div class="sw"><div class="chip" style="background:#2A2D3A"></div><div class="name">ink-700</div><div class="hex">#2A2D3A</div></div>
+    <div class="sw"><div class="chip" style="background:#14151B"></div><div class="name">ink-900</div><div class="hex">#14151B</div></div>
+  </div>
+</div>
+</body>
+</html>

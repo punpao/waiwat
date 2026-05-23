@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Service Marketplace Card — Elder</title>
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  body { margin:0; background:#FFF8F0; font-family: var(--font-thai); width: 700px; }
+  .card { padding: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .svc {
+    background: #FFFDF7;
+    border-radius: 22px;
+    padding: 18px;
+    box-shadow: 0 4px 12px rgba(20,24,50,0.06);
+    display: flex; flex-direction: column; gap: 12px;
+  }
+  .img {
+    width: 100%; height: 110px;
+    border-radius: 16px;
+    display: flex; align-items: center; justify-content: center;
+    color: white;
+  }
+  .img-a { background: linear-gradient(135deg,#5A9BD8,#1A4DA0); }
+  .img-b { background: linear-gradient(135deg,#8FD4B0,#2E7D5B); }
+  .title { font-size: 22px; font-weight: 700; color: #14151B; line-height: 1.2; }
+  .price {
+    display: inline-flex; align-items: center; gap: 6px;
+    color: #C77E0A; font-weight: 700; font-size: 20px;
+  }
+  .cta {
+    background: linear-gradient(135deg,#F5A623,#C77E0A);
+    color: white; border: 0; cursor: pointer;
+    font-family: var(--font-thai); font-weight: 700; font-size: 20px;
+    padding: 14px;
+    border-radius: 999px;
+    min-height: 56px;
+    box-shadow: 0 6px 18px rgba(245,166,35,0.30);
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="svc">
+    <div class="img img-a">
+      <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9h6l1 4v4h-2"/><path d="M3 17V8a2 2 0 0 1 2-2h9v11"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M10 8v3M8.5 9.5h3"/></svg>
+    </div>
+    <div class="title">พาไปโรงพยาบาล</div>
+    <div class="price">✨ 200 แต้ม</div>
+    <button class="cta">แลก</button>
+  </div>
+  <div class="svc">
+    <div class="img img-b">
+      <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V9l7-5 7 5v12"/><path d="M10 21v-6h4v6"/></svg>
+    </div>
+    <div class="title">ทำความสะอาดบ้าน</div>
+    <div class="price">✨ 150 แต้ม</div>
+    <button class="cta">แลก</button>
+  </div>
+</div>
+</body>
+</html>

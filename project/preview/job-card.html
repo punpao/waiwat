@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Volunteer Job Card</title>
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  body {
+    margin:0;
+    background:
+      radial-gradient(circle at 80% 20%, rgba(38,166,154,0.10), transparent 50%),
+      radial-gradient(circle at 20% 80%, rgba(245,166,35,0.08), transparent 50%),
+      #20305E;
+    font-family: var(--font-thai);
+    width: 700px;
+    position: relative;
+  }
+  body::before {
+    content: ''; position: absolute; inset: 0;
+    background:
+      linear-gradient(rgba(38,166,154,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(38,166,154,0.05) 1px, transparent 1px);
+    background-size: 32px 32px;
+    pointer-events: none;
+  }
+  .card { padding: 24px; position: relative; }
+  .job {
+    background: linear-gradient(135deg, #3D5198, #2B3E78);
+    border-radius: 20px;
+    padding: 18px;
+    display: flex;
+    gap: 14px;
+    box-shadow: 0 12px 32px rgba(15,25,60,0.40), inset 0 1px 0 rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.14);
+  }
+  .icon {
+    width: 56px; height: 56px;
+    border-radius: 16px;
+    background: rgba(245,166,35,0.20);
+    border: 1px solid rgba(245,166,35,0.18);
+    display:flex; align-items:center; justify-content:center;
+    color: #FFD27A;
+    flex: none;
+  }
+  .body { flex: 1; min-width: 0; color: white; }
+  .meta { display: flex; gap: 8px; flex-wrap: wrap; }
+  .tag {
+    display: inline-flex; align-items: center; gap: 5px;
+    font-size: 11px; font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 999px;
+    letter-spacing: 0.02em;
+  }
+  .tag-urgent { background: rgba(214,69,69,0.20); color: #FFB1B1; border: 1px solid rgba(214,69,69,0.18); }
+  .tag-loc    { background: rgba(255,255,255,0.10); color: rgba(255,255,255,0.80); border: 1px solid rgba(255,255,255,0.08); }
+  .title { font-size: 17px; font-weight: 600; margin-top: 8px; }
+  .desc  { font-size: 13px; color: rgba(255,255,255,0.68); margin-top: 4px; }
+  .footer {
+    display: flex; align-items: center; justify-content: space-between;
+    margin-top: 12px;
+  }
+  .reward {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: rgba(245,166,35,0.20);
+    color: #FFD27A;
+    padding: 6px 12px; border-radius: 999px;
+    font-weight: 700; font-size: 14px;
+    border: 1px solid rgba(245,166,35,0.18);
+  }
+  .cta {
+    background: linear-gradient(135deg, #26A69A, #00796B);
+    color: white; border: 0; cursor: pointer;
+    font-family: var(--font-thai); font-weight: 600; font-size: 13px;
+    padding: 9px 16px;
+    border-radius: 999px;
+    box-shadow: 0 4px 12px rgba(38,166,154,0.35);
+  }
+  .ico { width: 14px; height: 14px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="job">
+    <div class="icon">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2v-3l-3-7H6L3 14v3h2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
+    </div>
+    <div class="body">
+      <div class="meta">
+        <span class="tag tag-urgent">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          ด่วน · 3 ชม.
+        </span>
+        <span class="tag tag-loc">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 7-8 13-8 13s-8-6-8-13a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          บางรัก · 800 ม.
+        </span>
+      </div>
+      <div class="title">ช่วยพาคุณยายไปโรงพยาบาล</div>
+      <div class="desc">คุณยายสมศรี · นัดหมอ 10:30 น. · รถเข็น</div>
+      <div class="footer">
+        <span class="reward">
+          <svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 14.5 8.5 21 11 14.5 13.5 12 20 9.5 13.5 3 11 9.5 8.5Z"/></svg>
+          +200 แต้มปัญญา
+        </span>
+        <button class="cta">รับงาน</button>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

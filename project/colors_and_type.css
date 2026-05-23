@@ -1,0 +1,186 @@
+/* ============================================================
+   วัยวัฒน์ (Waiwat) Design System
+   colors_and_type.css — color + type tokens
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  /* ---------- PARENT CI (Hack for Rights — NHRC TH) ---------- */
+  --hfr-sky:        #4FC3F7;   /* sky blue — parent accent */
+  --hfr-sky-100:    #E1F5FE;
+  --hfr-sky-300:    #81D4FA;
+  --hfr-sky-700:    #0288D1;
+  --hfr-navy:       #1A237E;   /* deep navy — parent CI */
+  --hfr-navy-900:   #0E1654;
+  --hfr-navy-700:   #283593;
+  --hfr-navy-500:   #3949AB;
+
+  /* ---------- WAIWAT EXTENSION ---------- */
+  --waiwat-gold:        #F5A623;   /* warm gold — elder wisdom + heritage */
+  --waiwat-gold-100:    #FFF1D6;
+  --waiwat-gold-300:    #FFD27A;
+  --waiwat-gold-500:    #F5A623;
+  --waiwat-gold-700:    #C77E0A;
+  --waiwat-gold-900:    #7A4D00;
+
+  --waiwat-sage:        #4CAF82;   /* sage green — growth + community */
+  --waiwat-sage-100:    #DFF3E7;
+  --waiwat-sage-300:    #8FD4B0;
+  --waiwat-sage-500:    #4CAF82;
+  --waiwat-sage-700:    #2E7D5B;
+
+  --waiwat-teal:        #26A69A;   /* youth-mode accent (teal) */
+  --waiwat-teal-300:    #80CBC4;
+  --waiwat-teal-500:    #26A69A;
+  --waiwat-teal-700:    #00796B;
+
+  --waiwat-cream:       #FFF8F0;   /* elder background */
+  --waiwat-cream-soft:  #FAF1E1;   /* slightly warmer */
+  --waiwat-paper:       #FFFDF7;   /* card surface on cream */
+
+  /* ---------- NEUTRALS ---------- */
+  --ink-900: #14151B;   /* primary text on light */
+  --ink-700: #2A2D3A;
+  --ink-500: #565A6E;   /* secondary text */
+  --ink-300: #9095A8;   /* tertiary */
+  --ink-200: #C7CAD6;   /* divider */
+  --ink-100: #E6E8F0;   /* light divider */
+  --ink-050: #F4F5F9;   /* lightest surface */
+  --paper:   #FFFFFF;
+
+  /* ---------- YOUTH DARK PALETTE (map / AR) — bright "high-tech navy" ---------- */
+  --night-000: #20305E;   /* map base, AR backdrop — comfortably dark, not heavy */
+  --night-100: #2B3E78;
+  --night-200: #3D5198;
+  --night-300: #5466BA;
+  --night-glow: rgba(79, 195, 247, 0.22);  /* sky-blue glow at night */
+  --gold-glow:  rgba(245, 166, 35, 0.32);  /* AR spot glow */
+
+  /* ---------- SEMANTIC ---------- */
+  --bg:           var(--paper);
+  --bg-soft:      var(--ink-050);
+  --fg:           var(--ink-900);
+  --fg-muted:     var(--ink-500);
+  --fg-subtle:    var(--ink-300);
+  --border:       var(--ink-100);
+  --border-strong:var(--ink-200);
+
+  --brand-primary: var(--waiwat-gold);
+  --brand-deep:    var(--hfr-navy);
+  --brand-accent:  var(--waiwat-teal);
+
+  --success: var(--waiwat-sage-500);
+  --warning: #E08A00;
+  --danger:  #D64545;
+  --info:    var(--hfr-sky-700);
+
+  /* ---------- RADII ---------- */
+  --r-xs:  4px;
+  --r-sm:  8px;
+  --r-md:  14px;
+  --r-lg:  20px;
+  --r-xl:  28px;
+  --r-2xl: 36px;
+  --r-pill: 999px;
+
+  /* ---------- SHADOWS ---------- */
+  --shadow-xs: 0 1px 2px rgba(20, 24, 50, 0.06);
+  --shadow-sm: 0 2px 8px rgba(20, 24, 50, 0.06), 0 1px 2px rgba(20, 24, 50, 0.04);
+  --shadow-md: 0 8px 24px rgba(20, 24, 50, 0.08), 0 2px 4px rgba(20, 24, 50, 0.04);
+  --shadow-lg: 0 18px 48px rgba(20, 24, 50, 0.12), 0 4px 12px rgba(20, 24, 50, 0.06);
+  --shadow-gold: 0 10px 32px rgba(245, 166, 35, 0.30);
+  --shadow-glow-teal: 0 0 0 6px rgba(38, 166, 154, 0.18);
+  --shadow-glow-gold: 0 0 0 8px rgba(245, 166, 35, 0.20);
+  --shadow-night: 0 12px 36px rgba(0, 0, 0, 0.45);
+
+  /* ---------- SPACING (4 / 8 grid) ---------- */
+  --s-0: 0;
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-7: 32px;
+  --s-8: 40px;
+  --s-9: 56px;
+  --s-10: 72px;
+
+  /* ---------- MOTION ---------- */
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-spring:    cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-fast: 140ms;
+  --dur-base: 220ms;
+  --dur-slow: 360ms;
+
+  /* ---------- TYPE FAMILIES ---------- */
+  --font-thai:    'Prompt', 'Noto Sans Thai', system-ui, sans-serif;
+  --font-en:      'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Prompt', 'Inter', system-ui, sans-serif;
+  --font-mono:    'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* ---------- TYPE SCALE — base (Youth app, web) ---------- */
+  /* line-height shrinks as size grows */
+  --t-display:  44px / 1.10 var(--font-display);
+  --t-h1:       32px / 1.18 var(--font-display);
+  --t-h2:       24px / 1.25 var(--font-display);
+  --t-h3:       20px / 1.30 var(--font-display);
+  --t-body-lg:  17px / 1.55 var(--font-thai);
+  --t-body:     15px / 1.55 var(--font-thai);
+  --t-body-sm:  13px / 1.45 var(--font-thai);
+  --t-caption:  12px / 1.40 var(--font-thai);
+  --t-mono:     13px / 1.50 var(--font-mono);
+
+  /* ---------- ELDER TYPE SCALE — minimum 18px body, larger heads ---------- */
+  --t-elder-hero:    56px / 1.10 var(--font-display);  /* credit balance */
+  --t-elder-h1:      36px / 1.20 var(--font-display);
+  --t-elder-h2:      28px / 1.30 var(--font-display);
+  --t-elder-h3:      22px / 1.35 var(--font-display);
+  --t-elder-body:    20px / 1.55 var(--font-thai);     /* min body */
+  --t-elder-body-lg: 22px / 1.55 var(--font-thai);
+  --t-elder-button:  22px / 1.20 var(--font-display);  /* big tap */
+  --t-elder-label:   18px / 1.40 var(--font-thai);
+}
+
+/* ============================================================
+   Base + semantic helpers
+   ============================================================ */
+
+html, body {
+  font-family: var(--font-thai);
+  color: var(--fg);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.t-display  { font: 700 var(--t-display);  letter-spacing: -0.02em; }
+.t-h1       { font: 700 var(--t-h1);       letter-spacing: -0.015em; }
+.t-h2       { font: 600 var(--t-h2);       letter-spacing: -0.01em; }
+.t-h3       { font: 600 var(--t-h3); }
+.t-body-lg  { font: 400 var(--t-body-lg); }
+.t-body     { font: 400 var(--t-body); }
+.t-body-sm  { font: 400 var(--t-body-sm); }
+.t-caption  { font: 500 var(--t-caption); letter-spacing: 0.02em; }
+.t-mono     { font: 500 var(--t-mono); }
+
+/* Elder helpers */
+.e-hero     { font: 700 var(--t-elder-hero);   color: var(--waiwat-gold-700); letter-spacing: -0.02em; }
+.e-h1       { font: 700 var(--t-elder-h1);     color: var(--ink-900); }
+.e-h2       { font: 600 var(--t-elder-h2);     color: var(--ink-900); }
+.e-h3       { font: 600 var(--t-elder-h3); }
+.e-body     { font: 400 var(--t-elder-body);   color: var(--ink-700); }
+.e-body-lg  { font: 400 var(--t-elder-body-lg);color: var(--ink-700); }
+.e-button   { font: 600 var(--t-elder-button); }
+.e-label    { font: 500 var(--t-elder-label);  color: var(--ink-500); }
+
+/* Surface modes */
+.surface-youth {
+  background: var(--night-000);
+  color: #F2F4FA;
+}
+.surface-elder {
+  background: var(--waiwat-cream);
+  color: var(--ink-900);
+}
